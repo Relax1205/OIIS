@@ -1,0 +1,46 @@
+{
+  "student_id": 22,
+  "seed": 22,
+  "K_initial": 5,
+  "DEPTH_initial": 4,
+  "test_size": 0.3,
+  "knn_params": {
+    "n_neighbors": 9,
+    "weights": "uniform"
+  },
+  "knn_cv_accuracy": 0.971429,
+  "tree_params": {
+    "max_depth": 3,
+    "min_samples_leaf": 1
+  },
+  "tree_cv_accuracy": 0.980952,
+  "primary_model": "tree",
+  "rule": "max mean inner accuracy; tie -> knn",
+  "train_rows": 105,
+  "test_rows": 45,
+  "metrics": [
+    {
+      "model": "knn",
+      "cv_accuracy": 0.971429,
+      "train_accuracy": 0.9714285714285714,
+      "test_accuracy": 0.9555555555555556,
+      "test_macro_f1": 0.9553571428571429,
+      "test_errors": 2,
+      "primary": false
+    },
+    {
+      "model": "tree",
+      "cv_accuracy": 0.980952,
+      "train_accuracy": 0.9904761904761905,
+      "test_accuracy": 0.9333333333333333,
+      "test_macro_f1": 0.9332591768631814,
+      "test_errors": 3,
+      "primary": true
+    }
+  ],
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.5",
+    "scikit-learn": "1.9.1"
+  }
+}

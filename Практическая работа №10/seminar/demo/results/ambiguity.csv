@@ -1,0 +1,18 @@
+﻿словоформа;лемма;разбор;оценка
+стали;стать;VERB,perf,intr plur,past,indc;0.975342
+стали;сталь;NOUN,inan,femn sing,gent;0.010958
+стали;сталь;NOUN,inan,femn plur,nomn;0.005479
+стали;сталь;NOUN,inan,femn sing,datv;0.002739
+стали;сталь;NOUN,inan,femn sing,loct;0.002739
+стали;сталь;NOUN,inan,femn plur,accs;0.002739
+все;всё;PRCL;0.979166
+все;весь;ADJF,Subx,Apro plur,nomn;0.008333
+все;весь;ADJF,Subx,Apro inan,plur,accs;0.004166
+все;весь;ADJF,Subx,Apro neut,sing,nomn;0.004166
+все;весь;ADJF,Subx,Apro neut,sing,accs;0.004166
+всё;всё;PRCL;0.911547
+всё;весь;ADJF,Subx,Apro neut,sing,nomn;0.066339
+всё;весь;ADJF,Subx,Apro neut,sing,accs;0.022113
+печь;печь;NOUN,inan,femn sing,nomn;0.571428
+печь;печь;INFN,impf,tran;0.285714
+печь;печь;NOUN,inan,femn sing,accs;0.142857

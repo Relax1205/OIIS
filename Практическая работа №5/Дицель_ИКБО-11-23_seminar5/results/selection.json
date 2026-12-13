@@ -1,0 +1,19 @@
+{
+  "student_id": 22,
+  "seed": 22,
+  "K_initial": 5,
+  "DEPTH_initial": 4,
+  "test_size": 0.3,
+  "knn_params": {
+    "n_neighbors": 9,
+    "weights": "uniform"
+  },
+  "knn_cv_accuracy": 0.971429,
+  "tree_params": {
+    "max_depth": 3,
+    "min_samples_leaf": 1
+  },
+  "tree_cv_accuracy": 0.980952,
+  "primary_model": "tree",
+  "rule": "max mean inner accuracy; tie -> knn"
+}

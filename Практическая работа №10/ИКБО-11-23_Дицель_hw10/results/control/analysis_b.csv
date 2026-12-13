@@ -1,0 +1,192 @@
+﻿словоформа;лемма;разбор;оценка
+в;в;PREP;0.999327
+мастерской;мастерская;NOUN,inan,femn sing,gent;0.259259
+готовят;готовить;VERB,impf,tran plur,3per,pres,indc;1.0
+отчёт;отчёт;NOUN,inan,masc sing,accs;0.722222
+о;о;PREP;0.987885
+ремонте;ремонт;NOUN,inan,masc sing,loct;1.0
+городского;городской;ADJF neut,sing,gent;0.333333
+оборудования;оборудование;NOUN,inan,neut sing,gent;0.965517
+мастер;мастер;NOUN,anim,masc sing,nomn;1.0
+проверяет;проверять;VERB,impf,tran sing,3per,pres,indc;1.0
+крепления;крепление;NOUN,inan,neut sing,gent;0.625
+а;а;CONJ;0.997155
+ученик;ученик;NOUN,anim,masc sing,nomn;1.0
+записывает;записывать;VERB,impf,tran sing,3per,pres,indc;1.0
+результаты;результат;NOUN,inan,masc plur,nomn;0.619718
+проверки;проверка;NOUN,inan,femn sing,gent;0.842105
+в;в;PREP;0.999327
+журнале;журнал;NOUN,inan,masc sing,loct;1.0
+есть;есть;INFN,impf,tran;0.892857
+сведения;сведение;NOUN,inan,neut sing,gent;0.3333333333333333
+о;о;PREP;0.987885
+двух;два;NUMR gent;0.3333333333333333
+стойках;стойка;NOUN,inan,femn plur,loct;1.0
+защитном;защитный;ADJF,Qual masc,sing,loct;0.5
+кожухе;кожух;NOUN,inan,masc sing,loct;1.0
+и;и;CONJ;0.998263
+съёмной;съёмный;ADJF,Qual femn,sing,gent;0.4
+ручке;ручка;NOUN,inan,femn sing,datv;0.666666
+стойки;стойка;NOUN,inan,femn sing,gent;0.5
+очищают;очищать;VERB,impf,tran plur,3per,pres,indc;1.0
+от;от;PREP;1.0
+ржавчины;ржавчина;NOUN,inan,femn sing,gent;0.3333333333333333
+кожух;кожух;NOUN,inan,masc sing,nomn;0.666666
+выправляют;выправлять;VERB,impf,tran plur,3per,pres,indc;1.0
+ручку;ручка;NOUN,inan,femn sing,accs;1.0
+заменяют;заменять;VERB,impf,tran plur,3per,pres,indc;1.0
+перед;перед;PREP;0.996992
+сборкой;сборка;NOUN,inan,femn sing,ablt;1.0
+всё;всё;PRCL;0.911547
+оборудование;оборудование;NOUN,inan,neut sing,nomn;0.555555
+проверяют;проверять;VERB,impf,tran plur,3per,pres,indc;1.0
+повторно;повторно;ADVB;0.666666
+все;всё;PRCL;0.979166
+детали;деталь;NOUN,inan,femn plur,accs;0.352941
+с;с;PREP;0.997628
+повреждениями;повреждение;NOUN,inan,neut plur,ablt;1.0
+отмечают;отмечать;VERB,impf,tran plur,3per,pres,indc;1.0
+мелом;мел;NOUN,inan,masc,Sgtm sing,ablt;0.666666
+и;и;CONJ;0.998263
+откладывают;откладывать;VERB,impf,tran plur,3per,pres,indc;1.0
+на;на;PREP;0.998961
+отдельную;отдельный;ADJF,Qual femn,sing,accs;1.0
+полку;полка;NOUN,inan,femn sing,accs;0.473684
+для;для;PREP;0.999844
+одной;один;ADJF,Apro,Anum femn,sing,gent;0.474895
+стойки;стойка;NOUN,inan,femn sing,gent;0.5
+потребовалась;потребоваться;VERB,perf,intr femn,sing,past,indc;1.0
+новая;новый;ADJF,Qual femn,sing,nomn;1.0
+пластина;пластина;NOUN,inan,femn sing,nomn;1.0
+из;из;PREP;0.999673
+стали;стать;VERB,perf,intr plur,past,indc;0.975342
+лист;лист;NOUN,inan,masc sing,nomn;0.461538
+стали;стать;VERB,perf,intr plur,past,indc;0.975342
+разрезали;разрезать;VERB,impf,tran plur,past,indc;0.5
+на;на;PREP;0.998961
+три;три;NUMR inan,accs;0.5625
+заготовки;заготовка;NOUN,inan,femn sing,gent;0.666666
+толщину;толщина;NOUN,inan,femn sing,accs;1.0
+каждой;каждый;ADJF,Subx,Apro femn,sing,gent;0.458715
+заготовки;заготовка;NOUN,inan,femn sing,gent;0.666666
+измерили;измерить;VERB,perf,tran plur,past,indc;1.0
+штангенциркулем;штангенциркуль;NOUN,inan,masc sing,ablt;1.0
+и;и;CONJ;0.998263
+внесли;внести;VERB,perf,tran plur,past,indc;1.0
+в;в;PREP;0.999327
+журнал;журнал;NOUN,inan,masc sing,nomn;0.716417
+мастер;мастер;NOUN,anim,masc sing,nomn;1.0
+отметил;отметить;VERB,perf,tran masc,sing,past,indc;1.0
+что;что;CONJ;0.922033
+отверстия;отверстие;NOUN,inan,neut sing,gent;0.5
+в;в;PREP;0.999327
+старой;старый;ADJF,Qual femn,sing,gent;0.5625
+пластине;пластина;NOUN,inan,femn sing,datv;0.5
+расположены;расположить;PRTS,perf,past,pssv plur;1.0
+неровно;неровно;ADVB;0.5
+ученик;ученик;NOUN,anim,masc sing,nomn;1.0
+пересчитал;пересчитать;VERB,perf,tran masc,sing,past,indc;1.0
+крепёж;крепёж;NOUN,inan,masc sing,nomn;0.5
+и;и;CONJ;0.998263
+сравнил;сравнить;VERB,perf,tran masc,sing,past,indc;1.0
+размеры;размер;NOUN,inan,masc plur,nomn;0.657894
+винтов;винт;NOUN,inan,masc plur,gent;1.0
+с;с;PREP;0.997628
+чертежом;чертёж;NOUN,inan,masc sing,ablt;1.0
+после;после;PREP;0.987335
+этого;это;NPRO,neut sing,gent;0.729
+обе;оба;NUMR femn,nomn;0.5
+стойки;стойка;NOUN,inan,femn sing,gent;0.5
+закрепили;закрепить;VERB,perf,tran plur,past,indc;1.0
+на;на;PREP;0.998961
+раме;рама;NOUN,inan,femn sing,loct;0.6
+а;а;CONJ;0.997155
+повреждённые;повредить;PRTF,perf,tran,past,pssv plur,nomn;0.5
+детали;деталь;NOUN,inan,femn plur,accs;0.352941
+убрали;убрать;VERB,perf,tran plur,past,indc;1.0
+в;в;PREP;0.999327
+соседнем;соседний;ADJF masc,sing,loct;0.7
+помещении;помещение;NOUN,inan,neut sing,loct;1.0
+проверили;проверить;VERB,perf,tran plur,past,indc;1.0
+печь;печь;NOUN,inan,femn sing,nomn;0.571428
+дверца;дверца;NOUN,inan,femn sing,nomn;1.0
+печи;печь;NOUN,inan,femn sing,gent;0.40909
+закрывалась;закрываться;VERB,impf,intr femn,sing,past,indc;1.0
+неплотно;неплотно;ADVB;0.666666
+поэтому;поэтому;ADVB;1.0
+мастер;мастер;NOUN,anim,masc sing,nomn;1.0
+заменил;заменить;VERB,perf,tran masc,sing,past,indc;1.0
+петли;петля;NOUN,inan,femn sing,gent;0.4
+в;в;PREP;0.999327
+журнале;журнал;NOUN,inan,masc sing,loct;1.0
+указано;указать;PRTS,perf,past,pssv neut,sing;1.0
+что;что;CONJ;0.922033
+после;после;PREP;0.987335
+ремонта;ремонт;NOUN,inan,masc sing,gent;1.0
+в;в;PREP;0.999327
+этой;этот;ADJF,Subx,Apro,Anph femn,sing,gent;0.459783
+печи;печь;NOUN,inan,femn sing,gent;0.40909
+будут;быть;VERB,impf,intr plur,3per,futr,indc;1.0
+печь;печь;NOUN,inan,femn sing,nomn;0.571428
+пробные;пробный;ADJF,Qual plur,nomn;0.666666
+керамические;керамический;ADJF plur,nomn;0.6
+образцы;образец;NOUN,inan,masc plur,nomn;0.766666
+слово;слово;NOUN,inan,neut sing,nomn;0.59813
+печь;печь;NOUN,inan,femn sing,nomn;0.571428
+в;в;PREP;0.999327
+двух;два;NUMR gent;0.3333333333333333
+употреблениях;употребление;NOUN,inan,neut plur,loct;1.0
+имеет;иметь;VERB,impf,tran sing,3per,pres,indc;1.0
+разные;разный;ADJF,Qual plur,nomn;0.516949
+части;часть;NOUN,inan,femn sing,gent;0.477272
+речи;речь;NOUN,inan,femn sing,gent;0.557692
+ученик;ученик;NOUN,anim,masc sing,nomn;1.0
+внёс;внести;VERB,perf,tran masc,sing,past,indc;1.0
+оба;оба;NUMR masc,nomn;0.25
+предложения;предложение;NOUN,inan,neut plur,accs;0.428571
+в;в;PREP;0.999327
+отчёт;отчёт;NOUN,inan,masc sing,accs;0.722222
+и;и;CONJ;0.998263
+пояснил;пояснить;VERB,perf,tran masc,sing,past,indc;1.0
+почему;почему;ADVB,Ques;1.0
+одинаковая;одинаковый;ADJF,Qual femn,sing,nomn;1.0
+буквенная;буквенный;ADJF,Qual femn,sing,nomn;1.0
+запись;запись;NOUN,inan,femn sing,nomn;0.730769
+требует;требовать;VERB,impf,tran sing,3per,pres,indc;1.0
+проверки;проверка;NOUN,inan,femn sing,gent;0.842105
+разбора;разбор;NOUN,inan,masc sing,gent;1.0
+в;в;PREP;0.999327
+конце;конец;NOUN,inan,masc sing,loct;1.0
+смены;смена;NOUN,inan,femn sing,gent;0.870967
+мастер;мастер;NOUN,anim,masc sing,nomn;1.0
+сверил;сверить;VERB,perf,tran masc,sing,past,indc;1.0
+перечень;перечень;NOUN,inan,masc sing,accs;0.533333
+деталей;деталь;NOUN,inan,femn plur,gent;1.0
+с;с;PREP;0.997628
+журналом;журнал;NOUN,inan,masc sing,ablt;1.0
+в;в;PREP;0.999327
+окончательном;окончательный;ADJF neut,sing,loct;0.666666
+отчёте;отчёт;NOUN,inan,masc sing,loct;1.0
+он;он;NPRO,masc,3per,Anph sing,nomn;1.0
+указал;указать;VERB,perf,tran masc,sing,past,indc;1.0
+число;число;NOUN,inan,neut sing,nomn;0.61165
+заменённых;заменить;PRTF,perf,tran,past,pssv plur,gent;0.3333333333333333
+винтов;винт;NOUN,inan,masc plur,gent;1.0
+результаты;результат;NOUN,inan,masc plur,nomn;0.619718
+измерений;измерение;NOUN,inan,neut plur,gent;1.0
+и;и;CONJ;0.998263
+срок;срок;NOUN,inan,masc sing,accs;0.552941
+следующей;следующий;ADJF femn,sing,gent;0.125
+проверки;проверка;NOUN,inan,femn sing,gent;0.842105
+в;в;PREP;0.999327
+приложении;приложение;NOUN,inan,neut sing,loct;1.0
+оставили;оставить;VERB,perf,tran plur,past,indc;1.0
+чертёж;чертёж;NOUN,inan,masc sing,nomn;0.5
+новой;новый;ADJF,Qual femn,sing,gent;0.604982
+стойки;стойка;NOUN,inan,femn sing,gent;0.5
+и;и;CONJ;0.998263
+запись;запись;NOUN,inan,femn sing,nomn;0.730769
+о;о;PREP;0.987885
+замене;замена;NOUN,inan,femn sing,loct;0.692307
+съёмной;съёмный;ADJF,Qual femn,sing,gent;0.4
+ручки;ручка;NOUN,inan,femn sing,gent;0.615384

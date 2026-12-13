@@ -1,0 +1,284 @@
+﻿словоформа;лемма;разбор;оценка
+в;в;PREP;0.999327
+учебной;учебный;ADJF femn,sing,loct;0.526315
+группе;группа;NOUN,inan,femn sing,loct;0.563909
+мы;мы;NPRO,1per plur,nomn;1.0
+готовили;готовить;VERB,impf,tran plur,past,indc;1.0
+отчёт;отчёт;NOUN,inan,masc sing,accs;0.722222
+о;о;PREP;0.987885
+сравнении;сравнение;NOUN,inan,neut sing,loct;1.0
+двух;два;NUMR gent;0.3333333333333333
+рассказов;рассказ;NOUN,inan,masc plur,gent;0.888888
+каждый;каждый;ADJF,Subx,Apro inan,masc,sing,accs;0.621621
+студент;студент;NOUN,anim,masc sing,nomn;1.0
+получил;получить;VERB,perf,tran masc,sing,past,indc;1.0
+бумажный;бумажный;ADJF masc,sing,nomn;0.5
+текст;текст;NOUN,inan,masc sing,nomn;0.546666
+и;и;CONJ;0.998263
+электронную;электронный;ADJF femn,sing,accs;1.0
+копию;копия;NOUN,inan,femn sing,accs;1.0
+студенты;студент;NOUN,anim,masc plur,nomn;1.0
+читали;читать;VERB,impf,tran plur,past,indc;1.0
+тексты;текст;NOUN,inan,masc plur,nomn;0.556962
+по;по;PREP;0.998387
+абзацам;абзац;NOUN,inan,masc plur,datv;1.0
+выделяли;выделять;VERB,impf,tran plur,past,indc;1.0
+незнакомые;незнакомый;ADJF,Qual plur,nomn;0.833333
+слова;слово;NOUN,inan,neut sing,gent;0.449404
+и;и;CONJ;0.998263
+обсуждали;обсуждать;VERB,impf,tran plur,past,indc;1.0
+значение;значение;NOUN,inan,neut sing,accs;0.625
+выражений;выражение;NOUN,inan,neut plur,gent;1.0
+преподаватель;преподаватель;NOUN,anim,masc sing,nomn;1.0
+попросил;попросить;VERB,perf,tran masc,sing,past,indc;1.0
+сохранить;сохранить;INFN,perf,tran;1.0
+исходное;исходный;ADJF,Qual neut,sing,nomn;0.5
+написание;написание;NOUN,inan,neut sing,nomn;0.6
+включая;включая;PREP;0.983783
+букву;буква;NOUN,inan,femn sing,accs;1.0
+ё;ё;UNKN;1.0
+на;на;PREP;0.998961
+первой;первый;ADJF,Anum femn,sing,gent;0.512635
+странице;страница;NOUN,inan,femn sing,loct;0.945945
+упоминались;упоминаться;VERB,impf,intr plur,past,indc;1.0
+ёлка;ёлка;NOUN,inan,femn sing,nomn;1.0
+берёза;берёза;NOUN,inan,femn sing,nomn;1.0
+и;и;CONJ;0.998263
+небольшой;небольшой;ADJF femn,sing,gent;0.26923
+школьный;школьный;ADJF,Qual masc,sing,nomn;0.5
+двор;двор;NOUN,inan,masc sing,accs;0.714285
+возле;возле;PREP;0.966101
+ёлки;ёлка;NOUN,inan,femn sing,gent;0.6
+герои;герой;NOUN,anim,masc plur,nomn;1.0
+нашли;наслать;VERB,perf,tran sing,impr,excl;0.5
+записку;записка;NOUN,inan,femn sing,accs;1.0
+а;а;CONJ;0.997155
+под;под;PREP;0.977989
+берёзой;берёза;NOUN,inan,femn sing,ablt;1.0
+лежала;лежать;VERB,impf,intr femn,sing,past,indc;1.0
+старая;старый;ADJF,Qual femn,sing,nomn;1.0
+тетрадь;тетрадь;NOUN,inan,femn sing,accs;0.6
+после;после;PREP;0.987335
+обсуждения;обсуждение;NOUN,inan,neut sing,gent;0.853658
+студенты;студент;NOUN,anim,masc plur,nomn;1.0
+стали;стать;VERB,perf,intr plur,past,indc;0.975342
+читать;читать;INFN,impf,tran;1.0
+второй;второй;ADJF,Anum femn,sing,gent;0.453125
+рассказ;рассказ;NOUN,inan,masc sing,nomn;0.621621
+в;в;PREP;0.999327
+новом;новый;ADJF,Qual masc,sing,loct;0.646464
+тексте;текст;NOUN,inan,masc sing,loct;1.0
+знакомые;знакомый;ADJF,Subx,Qual plur,nomn;0.73913
+события;событие;NOUN,inan,neut plur,nomn;0.428571
+описывал;описывать;VERB,impf,tran masc,sing,past,indc;1.0
+другой;другой;ADJF,Subx,Apro femn,sing,gent;0.625
+герой;герой;NOUN,anim,masc sing,nomn;0.988636
+один;один;ADJF,Apro,Anum masc,sing,nomn;0.607142
+студент;студент;NOUN,anim,masc sing,nomn;1.0
+заметил;заметить;VERB,perf,tran masc,sing,past,indc;1.0
+расхождение;расхождение;NOUN,inan,neut sing,accs;0.666666
+в;в;PREP;0.999327
+датах;дата;NOUN,inan,femn plur,loct;1.0
+другой;другой;ADJF,Subx,Apro femn,sing,gent;0.625
+сравнил;сравнить;VERB,perf,tran masc,sing,past,indc;1.0
+имена;имя;NOUN,inan,neut plur,accs;0.57377
+участников;участник;NOUN,anim,masc plur,gent;0.832369
+мы;мы;NPRO,1per plur,nomn;1.0
+вернулись;вернуться;VERB,perf,intr plur,past,indc;1.0
+к;к;PREP;0.991397
+первому;первый;ADJF,Anum masc,sing,datv;0.75
+тексту;текст;NOUN,inan,masc sing,datv;1.0
+и;и;CONJ;0.998263
+проверили;проверить;VERB,perf,tran plur,past,indc;1.0
+спорное;спорный;ADJF,Qual neut,sing,nomn;0.5
+предложение;предложение;NOUN,inan,neut sing,accs;0.531914
+все;всё;PRCL;0.979166
+замечания;замечание;NOUN,inan,neut plur,accs;0.631578
+записали;записать;VERB,perf,tran plur,past,indc;0.5
+отдельно;отдельно;ADVB;0.941176
+чтобы;чтобы;CONJ;0.974358
+всё;всё;PRCL;0.911547
+содержание;содержание;NOUN,inan,neut sing,nomn;0.5
+исходного;исходный;ADJF,Qual neut,sing,gent;0.625
+рассказа;рассказ;NOUN,inan,masc sing,gent;1.0
+осталось;остаться;VERB,perf,intr neut,sing,past,indc;1.0
+доступным;доступный;ADJF,Qual masc,sing,ablt;0.5
+для;для;PREP;0.999844
+проверки;проверка;NOUN,inan,femn sing,gent;0.842105
+преподаватель;преподаватель;NOUN,anim,masc sing,nomn;1.0
+объяснил;объяснить;VERB,perf,tran masc,sing,past,indc;1.0
+что;что;CONJ;0.922033
+одинаковая;одинаковый;ADJF,Qual femn,sing,nomn;1.0
+запись;запись;NOUN,inan,femn sing,nomn;0.730769
+слова;слово;NOUN,inan,neut sing,gent;0.449404
+иногда;иногда;ADVB;1.0
+допускает;допускать;VERB,impf,tran sing,3per,pres,indc;1.0
+несколько;несколько;ADVB;0.915094
+грамматических;грамматический;ADJF plur,gent;0.5
+толкований;толкование;NOUN,inan,neut plur,gent;1.0
+затем;затем;ADVB,Dmns;1.0
+группа;группа;NOUN,inan,femn sing,nomn;1.0
+составляла;составлять;VERB,impf,tran femn,sing,past,indc;1.0
+таблицу;таблица;NOUN,inan,femn sing,accs;1.0
+частот;частота;NOUN,inan,femn plur,gent;1.0
+для;для;PREP;0.999844
+каждого;каждый;ADJF,Subx,Apro masc,sing,gent;0.538461
+текста;текст;NOUN,inan,masc sing,gent;1.0
+мы;мы;NPRO,1per plur,nomn;1.0
+подсчитали;подсчитать;VERB,perf,tran plur,past,indc;1.0
+слова;слово;NOUN,inan,neut sing,gent;0.449404
+определили;определить;VERB,perf,tran plur,past,indc;1.0
+леммы;лемма;NOUN,inan,femn sing,gent;0.3333333333333333
+и;и;CONJ;0.998263
+сохранили;сохранить;VERB,perf,tran plur,past,indc;1.0
+исходные;исходный;ADJF,Qual plur,nomn;0.5
+словоформы;словоформа;NOUN,inan,femn sing,gent;0.4
+в;в;PREP;0.999327
+таблице;таблица;NOUN,inan,femn sing,loct;0.863636
+слово;слово;NOUN,inan,neut sing,nomn;0.59813
+отчёт;отчёт;NOUN,inan,masc sing,accs;0.722222
+объединили;объединить;VERB,perf,tran plur,past,indc;1.0
+с;с;PREP;0.997628
+формами;форма;NOUN,inan,femn plur,ablt;1.0
+отчёта;отчёт;NOUN,inan,masc sing,gent;1.0
+и;и;CONJ;0.998263
+отчётом;отчёт;NOUN,inan,masc sing,ablt;1.0
+разные;разный;ADJF,Qual plur,nomn;0.516949
+формы;форма;NOUN,inan,femn sing,gent;0.676136
+слова;слово;NOUN,inan,neut sing,gent;0.449404
+студент;студент;NOUN,anim,masc sing,nomn;1.0
+также;также;PRCL;1.0
+попали;попасть;VERB,perf,intr plur,past,indc;0.3333333333333333
+в;в;PREP;0.999327
+общую;общий;ADJF femn,sing,accs;1.0
+строку;строка;NOUN,inan,femn sing,accs;1.0
+сравнивать;сравнивать;INFN,impf,tran;1.0
+абсолютные;абсолютный;ADJF plur,nomn;0.8
+числа;число;NOUN,inan,neut sing,gent;0.949579
+оказалось;оказаться;VERB,perf,intr neut,sing,past,indc;1.0
+неудобно;неудобно;ADVB,Prdx;0.8
+поскольку;поскольку;CONJ;1.0
+рассказы;рассказ;NOUN,inan,masc plur,nomn;0.5
+различались;различаться;VERB,impf,intr plur,past,indc;1.0
+длиной;длина;NOUN,inan,femn sing,ablt;1.0
+поэтому;поэтому;ADVB;1.0
+студенты;студент;NOUN,anim,masc plur,nomn;1.0
+вычислили;вычислить;VERB,perf,tran plur,past,indc;1.0
+доли;доля;NOUN,inan,femn sing,gent;0.833333
+и;и;CONJ;0.998263
+построили;построить;VERB,perf,tran plur,past,indc;1.0
+диаграмму;диаграмма;NOUN,inan,femn sing,accs;1.0
+на;на;PREP;0.998961
+рисунке;рисунок;NOUN,inan,masc sing,loct;1.0
+было;быть;VERB,impf,intr neut,sing,past,indc;0.96544
+видно;видно;CONJ,Prnt;0.3333333333333333
+какие;какой;ADJF,Apro plur,nomn;0.677215
+слова;слово;NOUN,inan,neut sing,gent;0.449404
+чаще;частый;COMP,Qual;0.983146
+встречаются;встречаться;VERB,impf,intr plur,3per,pres,indc;1.0
+в;в;PREP;0.999327
+каждом;каждый;ADJF,Subx,Apro masc,sing,loct;0.819277
+документе;документ;NOUN,inan,masc sing,loct;1.0
+в;в;PREP;0.999327
+итоговом;итоговый;ADJF masc,sing,loct;0.666666
+отчёте;отчёт;NOUN,inan,masc sing,loct;1.0
+мы;мы;NPRO,1per plur,nomn;1.0
+описали;описать;VERB,perf,tran plur,past,indc;1.0
+порядок;порядок;NOUN,inan,masc sing,accs;0.525423
+проверки;проверка;NOUN,inan,femn sing,gent;0.842105
+каждому;каждый;ADJF,Subx,Apro masc,sing,datv;0.869047
+студенту;студент;NOUN,anim,masc sing,datv;1.0
+поручили;поручить;VERB,perf,tran plur,past,indc;1.0
+сверить;сверить;INFN,perf,tran;1.0
+несколько;несколько;ADVB;0.915094
+строк;строка;NOUN,inan,femn plur,gent;1.0
+с;с;PREP;0.997628
+исходными;исходный;ADJF,Qual plur,ablt;1.0
+предложениями;предложение;NOUN,inan,neut plur,ablt;1.0
+проверка;проверка;NOUN,inan,femn sing,nomn;1.0
+текста;текст;NOUN,inan,masc sing,gent;1.0
+помогла;помочь;VERB,perf,intr femn,sing,past,indc;1.0
+найти;найти;INFN,perf,tran;1.0
+ошибку;ошибка;NOUN,inan,femn sing,accs;1.0
+в;в;PREP;0.999327
+выборе;выбор;NOUN,inan,masc sing,loct;1.0
+леммы;лемма;NOUN,inan,femn sing,gent;0.3333333333333333
+и;и;CONJ;0.998263
+объяснить;объяснить;INFN,perf,tran;1.0
+её;её;ADJF,Fixd,Apro,Anph neut,sing,gent;0.074074
+причину;причина;NOUN,inan,femn sing,accs;1.0
+при;при;PREP;0.99933
+этом;это;NPRO,neut sing,loct;0.606094
+автоматическую;автоматический;ADJF femn,sing,accs;1.0
+таблицу;таблица;NOUN,inan,femn sing,accs;1.0
+сохранили;сохранить;VERB,perf,tran plur,past,indc;1.0
+а;а;CONJ;0.997155
+ручное;ручной;ADJF neut,sing,nomn;0.666666
+исправление;исправление;NOUN,inan,neut sing,accs;0.666666
+представили;представить;VERB,perf,tran plur,past,indc;1.0
+отдельно;отдельно;ADVB;0.941176
+работа;работа;NOUN,inan,femn sing,nomn;1.0
+с;с;PREP;0.997628
+отчётом;отчёт;NOUN,inan,masc sing,ablt;1.0
+показала;показать;VERB,perf,tran femn,sing,past,indc;1.0
+почему;почему;ADVB,Ques;1.0
+нельзя;нельзя;PRED,pres;1.0
+считать;считать;INFN,perf,tran;0.5
+первый;первый;ADJF,Anum masc,sing,nomn;0.547619
+словарный;словарный;ADJF,Qual masc,sing,nomn;0.5
+вариант;вариант;NOUN,inan,masc sing,nomn;0.744186
+окончательной;окончательный;ADJF femn,sing,gent;0.454545
+интерпретацией;интерпретация;NOUN,inan,femn sing,ablt;1.0
+предложения;предложение;NOUN,inan,neut plur,accs;0.428571
+в;в;PREP;0.999327
+конце;конец;NOUN,inan,masc sing,loct;1.0
+занятия;занятие;NOUN,inan,neut sing,gent;0.406779
+мы;мы;NPRO,1per plur,nomn;1.0
+обменялись;обменяться;VERB,perf,intr plur,past,indc;1.0
+отчётами;отчёт;NOUN,inan,masc plur,ablt;1.0
+и;и;CONJ;0.998263
+повторили;повторить;VERB,perf,tran plur,past,indc;1.0
+вычисления;вычисление;NOUN,inan,neut sing,gent;0.384615
+все;всё;PRCL;0.979166
+студенты;студент;NOUN,anim,masc plur,nomn;1.0
+проверили;проверить;VERB,perf,tran plur,past,indc;1.0
+суммы;сумма;NOUN,inan,femn sing,gent;0.616666
+частот;частота;NOUN,inan,femn plur,gent;1.0
+перечни;перечень;NOUN,inan,masc plur,accs;0.666666
+словоформ;словоформа;NOUN,inan,femn plur,gent;1.0
+и;и;CONJ;0.998263
+подписи;подпись;NOUN,inan,femn plur,accs;0.538461
+диаграмм;диаграмма;NOUN,inan,femn plur,gent;1.0
+затем;затем;ADVB,Dmns;1.0
+преподаватель;преподаватель;NOUN,anim,masc sing,nomn;1.0
+попросил;попросить;VERB,perf,tran masc,sing,past,indc;1.0
+кратко;кратко;ADVB;0.833333
+объяснить;объяснить;INFN,perf,tran;1.0
+различия;различие;NOUN,inan,neut plur,nomn;0.393939
+между;между;PREP;1.0
+текстами;текст;NOUN,inan,masc plur,ablt;1.0
+мы;мы;NPRO,1per plur,nomn;1.0
+отметили;отметить;VERB,perf,tran plur,past,indc;1.0
+частое;частый;ADJF,Qual neut,sing,nomn;0.5
+упоминание;упоминание;NOUN,inan,neut sing,nomn;0.90909
+чтения;чтение;NOUN,inan,neut sing,gent;0.890909
+учебной;учебный;ADJF femn,sing,loct;0.526315
+группы;группа;NOUN,inan,femn sing,gent;0.863207
+и;и;CONJ;0.998263
+письменного;письменный;ADJF neut,sing,gent;0.8
+отчёта;отчёт;NOUN,inan,masc sing,gent;1.0
+готовые;готовый;ADJF,Qual plur,nomn;0.666666
+таблицы;таблица;NOUN,inan,femn sing,gent;0.73913
+приложили;приложить;VERB,perf,tran plur,past,indc;1.0
+к;к;PREP;0.991397
+работе;работа;NOUN,inan,femn sing,loct;0.75
+чтобы;чтобы;CONJ;0.974358
+другой;другой;ADJF,Subx,Apro femn,sing,gent;0.625
+читатель;читатель;NOUN,anim,masc sing,nomn;1.0
+мог;мочь;VERB,impf,intr masc,sing,past,indc;1.0
+воспроизвести;воспроизвести;INFN,perf,tran;1.0
+анализ;анализ;NOUN,inan,masc sing,nomn;0.783783
+и;и;CONJ;0.998263
+проверить;проверить;INFN,perf,tran;1.0
+каждое;каждый;ADJF,Subx,Apro neut,sing,nomn;0.714285
+число;число;NOUN,inan,neut sing,nomn;0.61165

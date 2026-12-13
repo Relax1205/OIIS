@@ -1,0 +1,7 @@
+|--- petal_width <= 0.75
+|   |--- weights: [35.00, 0.00, 0.00] class: 0
+|--- petal_width >  0.75
+|   |--- petal_width <= 1.75
+|   |   |--- weights: [0.00, 35.00, 3.00] class: 1
+|   |--- petal_width >  1.75
+|   |   |--- weights: [0.00, 0.00, 32.00] class: 2

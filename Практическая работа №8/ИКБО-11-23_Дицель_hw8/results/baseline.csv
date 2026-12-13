@@ -1,0 +1,11 @@
+,value
+TN,24
+FP,0
+FN,16
+TP,0
+accuracy,0.6
+precision,0.0
+recall,0.0
+f1,0.0
+precision_defined,False
+recall_defined,True

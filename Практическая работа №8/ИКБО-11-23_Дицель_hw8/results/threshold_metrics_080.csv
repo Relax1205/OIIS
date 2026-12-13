@@ -1,0 +1,2 @@
+threshold,TN,FP,FN,TP,accuracy,precision,recall,f1,precision_defined,recall_defined
+0.8,24,0,2,14,0.95,1.0,0.875,0.9333333333333333,True,True
